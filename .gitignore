@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.env.*
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tools
+.idea/
+.vscode/
+
+# Secrets (tự thêm nếu có)
+*.key
+*.pem
+*.pfx
+*.crt
+*.secret
